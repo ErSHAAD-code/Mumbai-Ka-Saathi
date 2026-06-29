@@ -1,0 +1,6 @@
+{
+  "name": "Mumbai Ka Sathi",
+  "description": "Mumbai Ka Sathi - Your reliable local companion for AI chats, local updates, and registering municipal/community complaints in Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
